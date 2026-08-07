@@ -1,0 +1,33 @@
+# Runtime / local fleet home (never ship)
+broker/jobs/
+broker/queue/
+broker/worktrees/
+broker/*.pid
+broker/*.lock
+broker/*.log
+broker/events.jsonl
+broker/heartbeat.json
+waves/
+projects/
+tests/.tmp-*/
+tests/fleet-arena/
+tests/gauntlet-fixture/
+tests/fleet-mirror/
+
+# Logs & OS
+*.log
+*.pid
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local env
+.env
+.env.*
+*.local
